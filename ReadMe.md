@@ -1,5 +1,7 @@
 ## JRecord 0.93.4 Readme
 
+### NOTE: This repository is a fork of github.com/bmTas/JRecord made by Qlik to add a few capabilities like support for mainframe floating points and un-compressed Cobol structures (among others). The changes can be found in [README-QLIK.md](README-QLIK.md) and they appear on branches that start with **QLIK-**
+
 This versions contains
 * Fix for running tests under maven
 * A new *parse* statment in RecordEditor-Xml File descriptions. This means all the parameters associated with a Cobol copybook in a Xml file
